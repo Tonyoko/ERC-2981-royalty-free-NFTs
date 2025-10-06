@@ -1,0 +1,21 @@
+{
+  "name": "nft-erc2981-royalty",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ERC-721 NFT с роялти (ERC-2981), cap на supply, метаданные по URI",
+  "scripts": {
+    "build": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "mint": "hardhat run scripts/mint.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.9"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5"
+  }
+}
+

@@ -1,0 +1,9 @@
+{
+  "name": "RoyaltyNFT #1",
+  "description": "Demo NFT with ERC-2981 royalties",
+  "image": "ipfs://bafy.../1.png",
+  "attributes": [
+    { "trait_type": "Generation", "value": 1 },
+    { "trait_type": "Special", "value": "True" }
+  ]
+}
